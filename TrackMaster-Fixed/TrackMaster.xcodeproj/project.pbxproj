@@ -1,0 +1,375 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001 /* TrackMasterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001 /* TrackMasterApp.swift */; };
+		A10002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002 /* ContentView.swift */; };
+		A10003 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003 /* AudioEngine.swift */; };
+		A10004 /* BPMDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004 /* BPMDetector.swift */; };
+		A10005 /* KeyDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005 /* KeyDetector.swift */; };
+		A10006 /* Metronome.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006 /* Metronome.swift */; };
+		A10007 /* StemSeparator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007 /* StemSeparator.swift */; };
+		A10008 /* FileImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008 /* FileImporter.swift */; };
+		A10009 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009 /* SessionManager.swift */; };
+		A10010 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010 /* Theme.swift */; };
+		A10011 /* ColorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011 /* ColorExtension.swift */; };
+		A10012 /* SongModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012 /* SongModel.swift */; };
+		A10013 /* StemModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013 /* StemModel.swift */; };
+		A10014 /* SetlistModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10014 /* SetlistModel.swift */; };
+		A10015 /* TopBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10015 /* TopBarView.swift */; };
+		A10016 /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016 /* WaveformView.swift */; };
+		A10017 /* StemGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10017 /* StemGridView.swift */; };
+		A10018 /* SetlistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10018 /* SetlistView.swift */; };
+		A10019 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10019 /* SettingsView.swift */; };
+		A10020 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10021 /* Assets.xcassets */; };
+		A10021 /* CrashReporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10022 /* CrashReporter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10001 /* TrackMasterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackMasterApp.swift; sourceTree = "<group>"; };
+		B10002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10003 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
+		B10004 /* BPMDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BPMDetector.swift; sourceTree = "<group>"; };
+		B10005 /* KeyDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyDetector.swift; sourceTree = "<group>"; };
+		B10006 /* Metronome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Metronome.swift; sourceTree = "<group>"; };
+		B10007 /* StemSeparator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StemSeparator.swift; sourceTree = "<group>"; };
+		B10008 /* FileImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileImporter.swift; sourceTree = "<group>"; };
+		B10009 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		B10010 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B10011 /* ColorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorExtension.swift; sourceTree = "<group>"; };
+		B10012 /* SongModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongModel.swift; sourceTree = "<group>"; };
+		B10013 /* StemModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StemModel.swift; sourceTree = "<group>"; };
+		B10014 /* SetlistModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetlistModel.swift; sourceTree = "<group>"; };
+		B10015 /* TopBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopBarView.swift; sourceTree = "<group>"; };
+		B10016 /* WaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		B10017 /* StemGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StemGridView.swift; sourceTree = "<group>"; };
+		B10018 /* SetlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetlistView.swift; sourceTree = "<group>"; };
+		B10019 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B10020 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10021 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10022 /* CrashReporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrashReporter.swift; sourceTree = "<group>"; };
+		C10001 /* TrackMaster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TrackMaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E10001 = {
+			isa = PBXGroup;
+			children = (
+				E10002 /* TrackMaster */,
+				E10008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E10002 /* TrackMaster */ = {
+			isa = PBXGroup;
+			children = (
+				B10001 /* TrackMasterApp.swift */,
+				B10002 /* ContentView.swift */,
+				B10020 /* Info.plist */,
+				B10021 /* Assets.xcassets */,
+				E10003 /* Audio */,
+				E10004 /* Core */,
+				E10005 /* Models */,
+				E10006 /* Views */,
+			);
+			path = TrackMaster;
+			sourceTree = "<group>";
+		};
+		E10003 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				B10003 /* AudioEngine.swift */,
+				B10004 /* BPMDetector.swift */,
+				B10005 /* KeyDetector.swift */,
+				B10006 /* Metronome.swift */,
+				B10007 /* StemSeparator.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		E10004 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B10008 /* FileImporter.swift */,
+				B10009 /* SessionManager.swift */,
+				B10022 /* CrashReporter.swift */,
+				B10010 /* Theme.swift */,
+				B10011 /* ColorExtension.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		E10005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10012 /* SongModel.swift */,
+				B10013 /* StemModel.swift */,
+				B10014 /* SetlistModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E10006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B10015 /* TopBarView.swift */,
+				B10016 /* WaveformView.swift */,
+				B10017 /* StemGridView.swift */,
+				B10018 /* SetlistView.swift */,
+				B10019 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E10008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10001 /* TrackMaster.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F10001 /* TrackMaster */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G10003 /* Build configuration list for PBXNativeTarget "TrackMaster" */;
+			buildPhases = (
+				F10002 /* Sources */,
+				D10001 /* Frameworks */,
+				F10003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TrackMaster;
+			productName = TrackMaster;
+			productReference = C10001 /* TrackMaster.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		H10001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					F10001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = G10001 /* Build configuration list for PBXProject "TrackMaster" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E10001;
+			productRefGroup = E10008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F10001 /* TrackMaster */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F10003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10020 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F10002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001 /* TrackMasterApp.swift in Sources */,
+				A10002 /* ContentView.swift in Sources */,
+				A10003 /* AudioEngine.swift in Sources */,
+				A10004 /* BPMDetector.swift in Sources */,
+				A10005 /* KeyDetector.swift in Sources */,
+				A10006 /* Metronome.swift in Sources */,
+				A10007 /* StemSeparator.swift in Sources */,
+				A10008 /* FileImporter.swift in Sources */,
+				A10009 /* SessionManager.swift in Sources */,
+				A10010 /* Theme.swift in Sources */,
+				A10011 /* ColorExtension.swift in Sources */,
+				A10012 /* SongModel.swift in Sources */,
+				A10013 /* StemModel.swift in Sources */,
+				A10014 /* SetlistModel.swift in Sources */,
+				A10015 /* TopBarView.swift in Sources */,
+				A10016 /* WaveformView.swift in Sources */,
+				A10017 /* StemGridView.swift in Sources */,
+				A10018 /* SetlistView.swift in Sources */,
+				A10019 /* SettingsView.swift in Sources */,
+				A10021 /* CrashReporter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		G10002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		G10004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		G10005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = PU4Z2XP55D;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TrackMaster/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TrackMaster;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		G10006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = PU4Z2XP55D;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TrackMaster/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TrackMaster;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G10001 /* Build configuration list for PBXProject "TrackMaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G10002 /* Debug */,
+				G10004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G10003 /* Build configuration list for PBXNativeTarget "TrackMaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G10005 /* Debug */,
+				G10006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = H10001 /* Project object */;
+}
